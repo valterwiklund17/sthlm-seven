@@ -20,12 +20,12 @@ const rows: SpecRow[] = [
   {
     icon: Shield,
     title: '7v7 Inomhus · 12 lag',
-    detail: '3 grupper (8 till kvartsfinal) · 1×18 min',
+    detail: '3 grupper (8 till kvartsfinal) · 1×20 min',
   },
   {
     icon: Trophy,
-    title: 'Prispott släpps snart',
-    detail: 'Kontantpris & exklusiva sponsorpriser',
+    title: 'Minst 10 000 kr cash',
+    detail: '+ partnerpriser · Utökas inför cupen',
   },
 ]
 
