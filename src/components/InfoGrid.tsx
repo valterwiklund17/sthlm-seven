@@ -24,8 +24,8 @@ const rows: SpecRow[] = [
   },
   {
     icon: Trophy,
-    title: 'Minst 10 000 kr cash',
-    detail: '+ partnerpriser · Utökas inför cupen',
+    title: 'Prispott 85 000+ kr',
+    detail: '10k cash · 5 000 kr EF-presentkort/spelare',
   },
 ]
 
